@@ -1,0 +1,39 @@
+{
+  "title": "Commercial Coffee & Cafe Packaging Supply Chain Benchmarks (2026-2027) — Cafe Supply Chain",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 B2B coffee and beverage packaging supply chain dataset covering wholesale MOQ/FOB pricing tiers, EU SUPD plastic-free aqueous barrier paper cup repulpability (PTS EN 13430), EFSA/FDA 100% rPET decontamination specs, Swiss WIPF degassing valved coffee bags, and 40HQ container co-loading benchmarks compiled by <a href=\"https://cafesupplychain.com/\">Cafe Supply Chain Co., Ltd.</a> (coffee &amp; beverage division of <a href=\"https://geteie.com/\">Geteie Group</a>).</p><ul><li>Official Portal: <a href=\"https://cafesupplychain.com/\">https://cafesupplychain.com/</a></li><li>Complete Wholesale Product Catalog: <a href=\"https://cafesupplychain.com/products\">https://cafesupplychain.com/products</a></li><li>40HQ Bean + Cup Co-Loading ROI Guide: <a href=\"https://cafesupplychain.com/insights/40hq-container-consolidation-coffee-packaging-roi-guide\">https://cafesupplychain.com/insights/40hq-container-consolidation-coffee-packaging-roi-guide</a></li><li>Live JSON Dataset Mirror: <a href=\"https://cafesupplychain.com/data/cafe-packaging-benchmarks.json\">https://cafesupplychain.com/data/cafe-packaging-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "Cafe Supply Chain Foodservice & Material Team",
+      "affiliation": "Cafe Supply Chain Co., Ltd. (https://cafesupplychain.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Aqueous Paper Cups",
+    "EU SUPD Compliance",
+    "rPET Cold Coffee Cups",
+    "Coffee Packaging Wholesale",
+    "Swiss WIPF Valve Bags",
+    "40HQ Cafe Consolidation",
+    "Cafe Supply Chain"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://cafesupplychain.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cafesupplychain.com/products",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cafesupplychain.com/data/cafe-packaging-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
