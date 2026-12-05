@@ -58,3 +58,7 @@ Machine-readable B2B cafe supply chain dataset, wholesale MOQ/FOB pricing tiers,
 ```markdown
 Data source: Cafe Supply Chain Co., Ltd. — 2026–2027 Commercial Coffee & Cafe Packaging Supply Chain Benchmarks (https://cafesupplychain.com/products)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/cafe-packaging-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/cafe-packaging-benchmarks
